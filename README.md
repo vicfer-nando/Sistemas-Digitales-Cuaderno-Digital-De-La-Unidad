@@ -12,7 +12,7 @@ Este cuaderno reúne y organiza los apuntes de **Sistemas Digitales** como mater
 
 ## Presentación del contenido
 
-Los apuntes relacionan los fundamentos de los microcontroladores con la programación y el uso de periféricos del ESP32. Incluyen conceptos esenciales, fórmulas, ejemplos de código y preguntas de autoevaluación, acompañados de fuentes para contrastar y ampliar lo estudiado.
+Los apuntes relacionan los fundamentos de los microcontroladores con la programación y el uso de periféricos del ESP32. Incluyen conceptos esenciales, fórmulas y ejemplos de código, acompañados de fuentes para contrastar y ampliar lo estudiado.
 
 ---
 
@@ -51,7 +51,7 @@ Cada semana dispone de un **README como índice** y de **archivos Markdown numer
 ## Cómo consultar el cuaderno
 
 1. **Elegir una unidad** en la tabla de navegación y revisar su presentación.
-2. **Abrir el índice semanal** para acceder a los temas, ejemplos y actividades de repaso.
+2. **Abrir el índice semanal** para acceder a los temas y ejemplos.
 3. **Consultar las referencias** en [FUENTES.md de Unidad 1](Unidad-01/FUENTES.md) o [Fuentes.md de Unidad 2](Unidad-02/Fuentes.md), según las citas de los apuntes.
 
 Antes de utilizar un ejemplo de código, revisar la variante del microcontrolador, la versión de la biblioteca y el contexto indicados en el tema.

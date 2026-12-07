@@ -16,7 +16,7 @@ Los contenidos de la **Semana 05** utilizan como aplicación el monitoreo de tem
 
 Los apuntes explican cómo elegir el muestreo y la resolución del ADC, convertir la lectura a temperatura, reducir fluctuaciones y tomar decisiones mediante histéresis. La semana se completa con el controlador HD44780, la interfaz I2C y la programación de la pantalla.
 
-**Organización:** ocho temas numerados, con fórmulas, ejemplos pertinentes y referencias al material de clase. Los ejemplos se sitúan en el contexto de **Arduino-ESP32 3.x**.
+**Organización:** ocho temas numerados, con fórmulas, ejemplos pertinentes y referencias bibliográficas. Los ejemplos se sitúan en el contexto de **Arduino-ESP32 3.x**.
 
 ### Temario y acceso directo
 
@@ -31,9 +31,9 @@ Los apuntes explican cómo elegir el muestreo y la resolución del ADC, converti
 | **07** | [Pantallas LCD 16x2 y controlador HD44780](Semana-05-Procesamiento-Digital-Senales-LCD/07-Pantallas-LCD-16x2-y-Controlador-HD44780.md) | Organización de la pantalla, memorias, señales de control y modo paralelo de 4 bits. |
 | **08** | [Comunicación I2C y programación LCD](Semana-05-Procesamiento-Digital-Senales-LCD/08-Comunicacion-I2C-y-Programacion-LCD.md) | PCF8574, SDA y SCL, escáner I2C, biblioteca LCD, actualización y caracteres personalizados. |
 
-### Índice y repaso semanal
+### Índice semanal
 
-El [README de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) reúne la ruta de estudio, las preguntas de autoevaluación y el repaso de los conceptos principales.
+El [README de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) reúne la navegación por los temas de la semana.
 
 ---
 
@@ -41,7 +41,7 @@ El [README de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.m
 
 Los apuntes estudian la representación de información, los niveles lógicos y la sincronización, y explican cómo intercambiar datos mediante UART, I2C y SPI en el **ESP32 clásico**.
 
-**Organización:** seis temas numerados, con tablas, fórmulas, un ejemplo breve de UART y referencias al material académico y a documentación oficial.
+**Organización:** seis temas numerados, con tablas, fórmulas, un ejemplo breve de UART y referencias a documentación oficial.
 
 ### Temario y acceso directo
 
@@ -54,15 +54,12 @@ Los apuntes estudian la representación de información, los niveles lógicos y 
 | **05** | [Protocolo SPI](Semana-06-Comunicacion-Serial/05-Protocolo-SPI.md) | MOSI/MISO, SCK, Chip Select, aplicaciones y límites. |
 | **06** | [Comparativa de interfaces seriales](Semana-06-Comunicacion-Serial/06-Comparativa-Interfaces-Seriales.md) | Diferencias de conexión, velocidad, selección y uso. |
 
-### Índice y repaso semanal
+### Índice semanal
 
-El [README de la Semana 06](Semana-06-Comunicacion-Serial/README.md) reúne los objetivos de aprendizaje, la navegación temática y las preguntas de autoevaluación.
+El [README de la Semana 06](Semana-06-Comunicacion-Serial/README.md) reúne los objetivos de aprendizaje y la navegación temática.
 
 ---
 
-## Materiales y fuentes bibliográficas
+## Fuentes bibliográficas
 
-Los dos PDF del docente y las anotaciones personales constituyen la base de la Semana 05. El portafolio en DOCX y la presentación en PPTX aportan el material de comunicación serial de la Semana 06. Las fuentes técnicas complementarias permiten contrastar las características de los componentes y las interfaces utilizadas.
-
-- **Referencias:** consultar [Fuentes.md](Fuentes.md), con bibliografía numerada y su relación con cada tema.
-- **Lectura del código:** distinguir los sketches independientes de los fragmentos que requieren integración y revisar las condiciones de hardware indicadas.
+La documentación técnica y las referencias bibliográficas de los temas desarrollados se encuentran disponibles en [Fuentes.md](Fuentes.md).
