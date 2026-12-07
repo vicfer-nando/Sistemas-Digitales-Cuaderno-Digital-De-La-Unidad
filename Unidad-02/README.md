@@ -1,14 +1,14 @@
 # Sistemas Digitales · Unidad 2
 
-**Adquisición, procesamiento y visualización de señales con ESP32**
+**Adquisición, procesamiento, visualización de señales y comunicación serial con ESP32**
 
-[Portada del cuaderno](../README.md) · [Índice de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) · [Fuentes bibliográficas](Fuentes.md)
+[Portada del cuaderno](../README.md) · [Índice de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) · [Índice de la Semana 06](Semana-06-Comunicacion-Serial/README.md) · [Fuentes bibliográficas](Fuentes.md)
 
 ## Presentación de la unidad
 
-Esta unidad estudia cómo una magnitud física se convierte en información que un microcontrolador puede procesar y mostrar. El recorrido comprende la adquisición de señales analógicas, su tratamiento digital y la presentación de resultados en una pantalla alfanumérica.
+Esta unidad estudia cómo una magnitud física se convierte en información que un microcontrolador puede procesar y mostrar. El recorrido comprende la adquisición de señales analógicas, su tratamiento digital, la presentación de resultados en una pantalla alfanumérica y la comunicación con dispositivos mediante interfaces seriales.
 
-Los contenidos desarrollados corresponden a la **Semana 05** y utilizan como aplicación el monitoreo de temperatura con **LM35, ESP32 clásico y LCD 16x2**.
+Los contenidos de la **Semana 05** utilizan como aplicación el monitoreo de temperatura con **LM35, ESP32 clásico y LCD 16x2**. La **Semana 06** desarrolla los fundamentos de comunicación digital y las interfaces **UART, I2C y SPI**.
 
 ---
 
@@ -37,9 +37,32 @@ El [README de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.m
 
 ---
 
+## Semana 06 · Comunicación serial: UART, I2C y SPI
+
+Los apuntes estudian la representación de información, los niveles lógicos y la sincronización, y explican cómo intercambiar datos mediante UART, I2C y SPI en el **ESP32 clásico**.
+
+**Organización:** seis temas numerados, con tablas, fórmulas, un ejemplo breve de UART y referencias al material académico y a documentación oficial.
+
+### Temario y acceso directo
+
+| N.º | Tema | Contenidos principales |
+|---|---|---|
+| **01** | [Fundamentos de comunicación digital](Semana-06-Comunicacion-Serial/01-Fundamentos-Comunicacion-Digital.md) | Bits, bytes, niveles lógicos, tierra común, protocolo, trama y búfer. |
+| **02** | [Comunicación síncrona y asíncrona](Semana-06-Comunicacion-Serial/02-Comunicacion-Sincrona-y-Asincrona.md) | Reloj, sincronización, baudios y tiempo de bit. |
+| **03** | [Protocolo UART](Semana-06-Comunicacion-Serial/03-Protocolo-UART.md) | Conexiones TX/RX, trama 8N1, UART del ESP32 y ejemplo a 9600 baudios. |
+| **04** | [Protocolo I2C](Semana-06-Comunicacion-Serial/04-Protocolo-I2C.md) | SDA/SCL, direcciones de 7 bits, ACK/NACK y resistencias pull-up. |
+| **05** | [Protocolo SPI](Semana-06-Comunicacion-Serial/05-Protocolo-SPI.md) | MOSI/MISO, SCK, Chip Select, aplicaciones y límites. |
+| **06** | [Comparativa de interfaces seriales](Semana-06-Comunicacion-Serial/06-Comparativa-Interfaces-Seriales.md) | Diferencias de conexión, velocidad, selección y uso. |
+
+### Índice y repaso semanal
+
+El [README de la Semana 06](Semana-06-Comunicacion-Serial/README.md) reúne los objetivos de aprendizaje, la navegación temática y las preguntas de autoevaluación.
+
+---
+
 ## Materiales y fuentes bibliográficas
 
-Los dos PDF del docente y las anotaciones personales constituyen la base de los apuntes. Las fuentes técnicas complementarias permiten contrastar las características de los componentes y las interfaces utilizadas.
+Los dos PDF del docente y las anotaciones personales constituyen la base de la Semana 05. El portafolio en DOCX y la presentación en PPTX aportan el material de comunicación serial de la Semana 06. Las fuentes técnicas complementarias permiten contrastar las características de los componentes y las interfaces utilizadas.
 
 - **Referencias:** consultar [Fuentes.md](Fuentes.md), con bibliografía numerada y su relación con cada tema.
 - **Lectura del código:** distinguir los sketches independientes de los fragmentos que requieren integración y revisar las condiciones de hardware indicadas.
