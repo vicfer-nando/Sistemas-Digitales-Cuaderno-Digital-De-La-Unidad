@@ -29,4 +29,4 @@ $$
 
 > **Unidades:** los bytes por segundo dependen también del formato de trama. No se obtienen directamente del número de baudios; el ejemplo 8N1 se desarrolla en el siguiente tema.
 
-**Base de clase:** [14], reloj y cálculo temporal; [15], diap. 10–11. **Verificación:** [16], [18] y [20]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [14], [16] y [18]. Véase [Fuentes](../Fuentes.md).

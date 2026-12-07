@@ -20,7 +20,7 @@ Las líneas indicadas **no incluyen GND ni alimentación**.
 
 > **Velocidades:** baudios, frecuencia de reloj y bytes útiles por segundo son magnitudes distintas. Las cifras dependen del hardware y del formato; no son tasas útiles garantizadas.
 
-**Base de clase:** [15], diap. 22. **Verificación:** [16], [18]–[21]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [14], [16]–[19]. Véase [Fuentes](../Fuentes.md).
 
 ## Cuándo elegir cada interfaz
 

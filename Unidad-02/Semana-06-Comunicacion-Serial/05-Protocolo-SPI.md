@@ -27,4 +27,4 @@ SPI no direcciona dispositivos como I2C. Los comandos y datos dependen del perif
 
 > **Velocidad:** la frecuencia admisible depende del periférico y del montaje; una frecuencia de reloj alta no garantiza igual tasa de datos útiles.
 
-**Base de clase:** [14]; [15], diap. 20–21. **Verificación:** [20] y [21]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [18] y [19]. Véase [Fuentes](../Fuentes.md).

@@ -22,7 +22,7 @@ El receptor detecta el flanco de inicio y muestrea cerca del centro de cada bit 
 | **UART1** | GPIO9/10 asociados a flash en módulos habituales; reasignar |
 | **UART2** | RX GPIO16, TX GPIO17; opción para periféricos externos |
 
-La **GPIO Matrix** reasigna señales a pines compatibles. TX requiere salida; comprobar pines ocupados y modelo de placa [6], [16].
+La **GPIO Matrix** reasigna señales a pines compatibles. TX requiere salida; comprobar pines ocupados y modelo de placa [6], [14].
 
 ## Ejemplo a 9600 baudios
 
@@ -40,4 +40,4 @@ Una trama tarda aproximadamente **1,042 ms**. Sin pausas, la tasa útil máxima 
 
 **Aplicaciones:** depuración, GPS y microcontroladores. **Ventaja:** sencillez. **Limitaciones:** enlace básico punto a punto, ruido y necesidad de velocidades compatibles.
 
-**Base de clase:** [14]; [15], diap. 10–15. **Verificación:** [16] y [17]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [14] y [15]. Véase [Fuentes](../Fuentes.md).

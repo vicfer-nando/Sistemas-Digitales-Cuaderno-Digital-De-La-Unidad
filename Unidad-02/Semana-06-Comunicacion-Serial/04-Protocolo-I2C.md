@@ -21,10 +21,10 @@ El controlador receptor termina una lectura con **NACK**; este no siempre indica
 
 ## Conexión y aplicaciones
 
-Las líneas son **open-drain**: fuerzan el bajo o se liberan; las **resistencias pull-up** producen el alto. Arduino-ESP32 genérico clásico usa **GPIO21/SDA y GPIO22/SCL**, reasignables. Son habituales **100 y 400 kHz** [11], [18].
+Las líneas son **open-drain**: fuerzan el bajo o se liberan; las **resistencias pull-up** producen el alto. Arduino-ESP32 genérico clásico usa **GPIO21/SDA y GPIO22/SCL**, reasignables. Son habituales **100 y 400 kHz** [11], [16].
 
 > **Cableado:** usar niveles compatibles con 3,3 V. Dos Targets con igual dirección requieren cambiarla o separar sus buses mediante un multiplexor.
 
 **Aplicaciones:** sensores, RTC y LCD/OLED. **Ventaja:** pocos pines para varios dispositivos. **Limitaciones:** conflictos de dirección, capacitancia del cableado y menor velocidad habitual que SPI.
 
-**Base de clase:** [14]; [15], diap. 16–19. **Verificación:** [11], [18] y [19]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [11], [16] y [17]. Véase [Fuentes](../Fuentes.md).

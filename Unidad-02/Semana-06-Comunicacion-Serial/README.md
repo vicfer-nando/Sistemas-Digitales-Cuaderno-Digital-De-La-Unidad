@@ -21,15 +21,3 @@ La semana relaciona los fundamentos de comunicación digital con las interfaces 
 | **04** | [Protocolo I2C](04-Protocolo-I2C.md) | SDA/SCL, direcciones, ACK/NACK, open-drain y pull-ups. |
 | **05** | [Protocolo SPI](05-Protocolo-SPI.md) | MOSI/MISO, reloj, Chip Select y aplicaciones. |
 | **06** | [Comparativa de interfaces seriales](06-Comparativa-Interfaces-Seriales.md) | Conexiones, velocidades, ventajas, límites y elección del protocolo. |
-
-## Autoevaluación
-
-- ¿Por qué UART necesita velocidades compatibles aunque no comparta reloj?
-- ¿Por qué 9600 baudios en 8N1 permiten como máximo 960 bytes útiles por segundo?
-- ¿Cómo se selecciona un dispositivo en I2C y en SPI?
-
-## Repaso de la semana
-
-- Revisar GND común y compatibilidad eléctrica antes de conectar dispositivos.
-- Diferenciar velocidad de señalización, bits de control y datos útiles.
-- Consultar las citas [6], [11] y [14]–[21] en las [fuentes bibliográficas de la unidad](../Fuentes.md).

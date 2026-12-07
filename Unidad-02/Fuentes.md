@@ -55,37 +55,31 @@ Las fuentes en línea siguientes se verificaron el **29 de noviembre de 2026**. 
 
 ## Fuentes incorporadas para la Semana 06
 
-Las referencias [1]–[13] y la relación de temas de la Semana 5 se conservan sin cambios. Para la Semana 06 se consultaron también [6] (pines y características eléctricas) y [11] (pines I2C), verificadas nuevamente el **6 de diciembre de 2026**. La numeración continúa a continuación.
-
-### Material académico
-
-[14] *Portafolio Sistemas*, s. f. Archivo `Portafolio Sistemas.docx`, proporcionado por el usuario; material no publicado. Se consultaron las anotaciones y transcripciones sobre bits, bytes, niveles eléctricos, tierra común, protocolo, trama, búfer, sincronización, UART, I2C y SPI. Los pasajes se localizan por tema dentro del apartado «Semana 6», sin atribuirles una paginación fija ni una URL pública.
-
-[15] *Explicación de interfaces seriales: UART, I2C y SPI*, s. f. Subtítulo de la presentación académica en PPTX proporcionada por el usuario, 23 diapositivas; material no publicado, sin autor identificable ni URL pública. Se utilizaron exclusivamente las diapositivas 10–22: UART (10–15), I2C (16–19), SPI (20–21) y comparativa (22). La numeración cuenta desde la portada y el título citado corresponde al subtítulo visible en ella.
+Para los niveles eléctricos y los pines I2C se utilizan también [6] y [11], respectivamente.
 
 ### Documentación técnica
 
-[16] Espressif Systems, “Universal Asynchronous Receiver/Transmitter (UART)”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Periférico UART](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/uart.html). Consulta: 6 dic. 2026. Introducción, parámetros de comunicación, búferes y asignación de pines mediante IO_MUX o GPIO Matrix.
+[14] Espressif Systems, “Universal Asynchronous Receiver/Transmitter (UART)”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Periférico UART](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/uart.html). Consulta: 6 dic. 2026. Introducción, parámetros de comunicación, búferes y asignación de pines mediante IO_MUX o GPIO Matrix.
 
-[17] Espressif Systems, “Serial (UART)”, *Arduino ESP32, documentación de la biblioteca*. [En línea]. Disponible: [API HardwareSerial](https://docs.espressif.com/projects/arduino-esp32/en/latest/libraries/serial.html). Consulta: 6 dic. 2026. Disponibilidad según SoC y firma de `begin(baud, config, rxPin, txPin)` para el ejemplo UART 8N1.
+[15] Espressif Systems, “Serial (UART)”, *Arduino ESP32, documentación de la biblioteca*. [En línea]. Disponible: [API HardwareSerial](https://docs.espressif.com/projects/arduino-esp32/en/latest/libraries/serial.html). Consulta: 6 dic. 2026. Disponibilidad según SoC y firma de `begin(baud, config, rxPin, txPin)` para el ejemplo UART 8N1.
 
-[18] Espressif Systems, “Inter-Integrated Circuit (I2C)”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Periférico I2C](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/i2c.html). Consulta: 6 dic. 2026. Introducción: comunicación síncrona, líneas open-drain, resistencias pull-up y modos de 100 y 400 kHz.
+[16] Espressif Systems, “Inter-Integrated Circuit (I2C)”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Periférico I2C](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/i2c.html). Consulta: 6 dic. 2026. Introducción: comunicación síncrona, líneas open-drain, resistencias pull-up y modos de 100 y 400 kHz.
 
-[19] NXP Semiconductors, *I2C-bus specification and user manual*, UM10204, rev. 7.0, 1 oct. 2021. [En línea]. Disponible: [Especificación del bus I2C](https://www.nxp.com/docs/en/user-guide/UM10204.pdf). Consulta: 6 dic. 2026. Secciones 3.1.4–3.1.6, 3.1.10 y 3.1.12: START/STOP, bytes, ACK/NACK, dirección, R/W y direcciones reservadas; terminología Controller/Target.
+[17] NXP Semiconductors, *I2C-bus specification and user manual*, UM10204, rev. 7.0, 1 oct. 2021. [En línea]. Disponible: [Especificación del bus I2C](https://www.nxp.com/docs/en/user-guide/UM10204.pdf). Consulta: 6 dic. 2026. Secciones 3.1.4–3.1.6, 3.1.10 y 3.1.12: START/STOP, bytes, ACK/NACK, dirección, R/W y direcciones reservadas; terminología Controller/Target.
 
-[20] Espressif Systems, “SPI Master Driver”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Interfaz SPI del controlador](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/spi_master.html). Consulta: 6 dic. 2026. Terminología de MOSI, MISO, SCLK y CS; bus compartido y transferencias full-duplex.
+[18] Espressif Systems, “SPI Master Driver”, *ESP-IDF Programming Guide*, ESP32. [En línea]. Disponible: [Interfaz SPI del controlador](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/peripherals/spi_master.html). Consulta: 6 dic. 2026. Terminología de MOSI, MISO, SCLK y CS; bus compartido y transferencias full-duplex.
 
-[21] Espressif Systems, “SPI”, *Arduino-ESP32, documentación de la API*. [En línea]. Disponible: [API y ejemplo de buses SPI](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/spi.html). Consulta: 6 dic. 2026. Ejemplo de configuración del reloj a 1 MHz y selección mediante SS/CS.
+[19] Espressif Systems, “SPI”, *Arduino-ESP32, documentación de la API*. [En línea]. Disponible: [API y ejemplo de buses SPI](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/spi.html). Consulta: 6 dic. 2026. Ejemplo de configuración del reloj a 1 MHz y selección mediante SS/CS.
 
 ### Relación con los apuntes de la Semana 06
 
-| Tema | Base de clase | Verificación o complemento |
-|---|---|---|
-| 01 · Fundamentos de comunicación digital | [14], fundamentos y búfer | [6], características eléctricas; [16], búferes |
-| 02 · Comunicación síncrona y asíncrona | [14], reloj y cálculo temporal; [15], diap. 10–11 | [16], [18], [20]; cálculo propio de tiempo de bit |
-| 03 · UART | [14], UART; [15], diap. 10–15 | [6], [16], [17]; cálculo propio para 8N1 |
-| 04 · I2C | [14], I2C; [15], diap. 16–19 | [11], [18], [19] |
-| 05 · SPI | [14], SPI; [15], diap. 20–21 | [20], [21] |
-| 06 · Comparativa | [15], diap. 22 | [16], [18]–[21] |
+| Tema | Referencias técnicas |
+|---|---|
+| 01 · Fundamentos de comunicación digital | [6], características eléctricas; [14], búferes |
+| 02 · Comunicación síncrona y asíncrona | [14], [16], [18] |
+| 03 · UART | [6], [14], [15] |
+| 04 · I2C | [11], [16], [17] |
+| 05 · SPI | [18], [19] |
+| 06 · Comparativa | [14], [16]–[19] |
 
 [Índice de la Semana 06](Semana-06-Comunicacion-Serial/README.md)

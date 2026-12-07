@@ -26,4 +26,4 @@ La cantidad de líneas, por sí sola, no determina la velocidad final.
 - **Transmisor y receptor:** envían y reciben información, respectivamente.
 - **Búfer:** memoria temporal para bytes pendientes de transmisión o lectura; si se llena sin atenderlo, pueden perderse datos.
 
-**Base de clase:** [14], fundamentos y búfer. **Verificación:** [6] y [16]. Véase [Fuentes](../Fuentes.md).
+**Referencias:** [6] y [14]. Véase [Fuentes](../Fuentes.md).
