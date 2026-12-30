@@ -23,7 +23,7 @@ La siguiente tabla permite acceder a las portadas de cada unidad y reconocer los
 | Unidad | Semanas | Contenidos | Navegación |
 |---|---|---|---|
 | **Unidad 1** | 01–04 | Fundamentos de microcontroladores, CPU y memoria; arquitectura y programación del ESP32; temporizadores e interrupciones. | [Consultar Unidad 1](Unidad-01/README.md) |
-| **Unidad 2** | 05–06 | Procesamiento digital de señales, adquisición de temperatura con LM35, filtrado, histéresis y visualización en LCD mediante I2C; fundamentos de comunicación serial e interfaces UART, I2C y SPI. | [Consultar Unidad 2](Unidad-02/README.md) |
+| **Unidad 2** | 05–09 | Procesamiento digital de señales, adquisición de temperatura con LM35, filtrado, histéresis y visualización en LCD mediante I2C, interfaces UART, I2C y SPI, sistemas de tiempo real, planificación, procesos e hilos. | [Consultar Unidad 2](Unidad-02/README.md) |
 
 ## Estructura del repositorio
 
@@ -43,7 +43,10 @@ La estructura principal distingue la portada del cuaderno, los índices de unida
     ├── README.md
     ├── Fuentes.md
     ├── Semana-05-Procesamiento-Digital-Senales-LCD/
-    └── Semana-06-Comunicacion-Serial/
+    ├── Semana-06-Comunicacion-Serial/
+    ├── Semana-07-Interfaces-Seriales-en-ESP32/
+    ├── Semana-08-RTOS-y-Planificacion-de-Tareas/
+    └── Semana-09-Procesos-e-Hilos/
 ```
 
 Cada semana dispone de un **README como índice** y de **archivos Markdown numerados por tema**. Los nombres descriptivos permiten localizar los apuntes y seguir su orden de estudio.

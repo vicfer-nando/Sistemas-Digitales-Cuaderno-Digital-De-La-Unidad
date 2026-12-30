@@ -83,3 +83,27 @@ Para los niveles eléctricos y los pines I2C se utilizan también [6] y [11], re
 | 06 · Comparativa | [14], [16]–[19] |
 
 [Índice de la Semana 06](Semana-06-Comunicacion-Serial/README.md)
+
+## Fuentes de las semanas 07–09
+
+[20] [Microchip · Modos SPI del ATmega328/P](https://docs.arduino.cc/resources/datasheets/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf#page=220). Consulta del 30 dic. de 2026.
+
+[21] [FreeRTOS · RTOS Fundamentals](https://education.freertos.org/Documentation/01-FreeRTOS-quick-start/01-Beginners-guide/01-RTOS-fundamentals). Consulta del 30 dic. de 2026.
+
+[22] [Zephyr · Scheduling](https://docs.zephyrproject.org/latest/kernel/services/scheduling/index.html). Consulta del 30 dic. de 2026.
+
+[23] [Zephyr · Threads](https://docs.zephyrproject.org/latest/kernel/services/threads/index.html). Consulta del 30 dic. de 2026.
+
+[24] [Arpaci-Dusseau y Arpaci-Dusseau · Concurrency: An Introduction](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf). Consulta del 30 dic. de 2026.
+
+[25] [Linux · Hilos POSIX](https://man7.org/linux/man-pages/man7/pthreads.7.html). Consulta del 30 dic. de 2026.
+
+[26] [Espressif · Planificación multinúcleo](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/system/freertos_idf.html). Consulta del 30 dic. de 2026.
+
+[27] [Zephyr · Mutexes](https://docs.zephyrproject.org/latest/kernel/services/synchronization/mutexes.html). Consulta del 30 dic. de 2026.
+
+| Semana | Referencias técnicas |
+|---|---|
+| [07](Semana-07-Interfaces-Seriales-en-ESP32/README.md) | [11], [15], [17], [19], [20] |
+| [08](Semana-08-RTOS-y-Planificacion-de-Tareas/README.md) | [21], [22], [23] |
+| [09](Semana-09-Procesos-e-Hilos/README.md) | [22], [23], [24], [25], [26], [27] |
