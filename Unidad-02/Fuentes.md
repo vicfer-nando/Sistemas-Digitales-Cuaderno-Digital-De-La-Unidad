@@ -107,3 +107,18 @@ Para los niveles eléctricos y los pines I2C se utilizan también [6] y [11], re
 | [07](Semana-07-Interfaces-Seriales-en-ESP32/README.md) | [11], [15], [17], [19], [20] |
 | [08](Semana-08-RTOS-y-Planificacion-de-Tareas/README.md) | [21], [22], [23] |
 | [09](Semana-09-Procesos-e-Hilos/README.md) | [22], [23], [24], [25], [26], [27] |
+
+## Fuentes de las semanas 10 y 11
+
+[28] [FreeRTOS · Task Management](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book/blob/main/ch04.md). *Mastering the FreeRTOS Real Time Kernel*, cap. 4. Consulta del 30 dic. de 2026.
+
+[29] [FreeRTOS · Queue Management](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book/blob/main/ch05.md). *Mastering the FreeRTOS Real Time Kernel*, cap. 5. Consulta del 30 dic. de 2026.
+
+[30] [FreeRTOS · Interrupt Management](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book/blob/main/ch07.md). *Mastering the FreeRTOS Real Time Kernel*, cap. 7. Consulta del 30 dic. de 2026.
+
+[31] [FreeRTOS · Resource Management](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book/blob/main/ch08.md). *Mastering the FreeRTOS Real Time Kernel*, cap. 8. Consulta del 30 dic. de 2026.
+
+| Semana | Referencias técnicas |
+|---|---|
+| [10](Semana-10-Introduccion-a-FreeRTOS/README.md) | [26], [28] |
+| [11](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/README.md) | [7], [26], [29], [30], [31] |

@@ -2,15 +2,17 @@
 
 **Procesamiento de señales, comunicación serial y sistemas de tiempo real con ESP32**
 
-[Portada del cuaderno](../README.md) · [Índice de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) · [Índice de la Semana 06](Semana-06-Comunicacion-Serial/README.md) · [Índice de la Semana 07](Semana-07-Interfaces-Seriales-en-ESP32/README.md) · [Índice de la Semana 08](Semana-08-RTOS-y-Planificacion-de-Tareas/README.md) · [Índice de la Semana 09](Semana-09-Procesos-e-Hilos/README.md) · [Fuentes bibliográficas](Fuentes.md)
+[Portada del cuaderno](../README.md) · [Índice de la Semana 05](Semana-05-Procesamiento-Digital-Senales-LCD/README.md) · [Índice de la Semana 06](Semana-06-Comunicacion-Serial/README.md) · [Índice de la Semana 07](Semana-07-Interfaces-Seriales-en-ESP32/README.md) · [Índice de la Semana 08](Semana-08-RTOS-y-Planificacion-de-Tareas/README.md) · [Índice de la Semana 09](Semana-09-Procesos-e-Hilos/README.md) · [Índice de la Semana 10](Semana-10-Introduccion-a-FreeRTOS/README.md) · [Índice de la Semana 11](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/README.md) · [Fuentes bibliográficas](Fuentes.md)
 
 ## Presentación de la unidad
+
+El sílabo asigna a la Unidad 2 las **semanas 07–11** (37,5 horas). Esta carpeta también conserva las semanas 05 y 06 como antecedentes de los ejemplos con ESP32.
 
 Esta unidad estudia cómo una magnitud física se convierte en información que un microcontrolador puede procesar y mostrar. El recorrido comprende la adquisición de señales analógicas, su tratamiento digital, la presentación de resultados en una pantalla alfanumérica y la comunicación con dispositivos mediante interfaces seriales.
 
 Los contenidos de la **Semana 05** utilizan como aplicación el monitoreo de temperatura con **LM35, ESP32 clásico y LCD 16x2**. La **Semana 06** desarrolla los fundamentos de comunicación digital y las interfaces **UART, I2C y SPI**.
 
-La **Semana 07** aplica estas interfaces al intercambio de datos. Las **semanas 08 y 09** estudian cómo planificar las tareas de adquisición, control y visualización, y cómo compartir una medición entre hilos.
+La **Semana 07** aplica estas interfaces al intercambio de datos. Las **semanas 08 y 09** estudian cómo planificar las tareas de adquisición, control y visualización, y cómo compartir una medición entre hilos. La **Semana 10** aplica estas ideas a la planificación en FreeRTOS. La **Semana 11** integra las tareas mediante colas, semáforos y mutex.
 
 ---
 
@@ -116,6 +118,44 @@ La adquisición y la pantalla pueden avanzar al mismo tiempo y utilizar una mism
 | 06 | [Datos compartidos en el ESP32](Semana-09-Procesos-e-Hilos/06-Datos-Compartidos-en-el-ESP32.md) | Lectura coherente, exclusión mutua y tiempo de bloqueo. |
 
 [Índice de la Semana 09](Semana-09-Procesos-e-Hilos/README.md)
+
+---
+
+## Semana 10 · Introducción a FreeRTOS y planificación en el ESP32
+
+En un monitor de temperatura, la adquisición necesita un ritmo estable y la pantalla puede esperar. FreeRTOS permite asignar a cada tarea su período, prioridad y condición de espera.
+
+### Temario y acceso directo
+
+| N.º | Tema | Contenidos principales |
+|:---:|---|---|
+| 01 | [El núcleo de FreeRTOS](Semana-10-Introduccion-a-FreeRTOS/01-Nucleo-de-FreeRTOS.md) | Tareas, planificador, interrupciones y tiempo del sistema. |
+| 02 | [Creación de tareas en el ESP32](Semana-10-Introduccion-a-FreeRTOS/02-Creacion-de-Tareas.md) | Función, pila, parámetros, prioridad y resultado de creación. |
+| 03 | [Prioridades y desalojo](Semana-10-Introduccion-a-FreeRTOS/03-Prioridades-y-Desalojo.md) | Tareas listas, bloqueo y riesgo de inanición. |
+| 04 | [Muestreo periódico sin deriva acumulada](Semana-10-Introduccion-a-FreeRTOS/04-Muestreo-Periodico.md) | Retardo relativo, referencia temporal y vencimientos. |
+| 05 | [Afinidad y planificación multinúcleo](Semana-10-Introduccion-a-FreeRTOS/05-Afinidad-y-Planificacion-SMP.md) | Elegibilidad, reparto de CPU y límites del paralelismo. |
+| 06 | [Tiempo de respuesta y prioridad](Semana-10-Introduccion-a-FreeRTOS/06-Analisis-de-Respuesta.md) | Carga, interferencia, plazo y elección de prioridad. |
+
+[Índice de la Semana 10](Semana-10-Introduccion-a-FreeRTOS/README.md)
+
+---
+
+## Semana 11 · Comunicación y sincronización entre tareas con FreeRTOS
+
+El sensor produce datos más rápido de lo que la pantalla puede mostrarlos. El diseño del canal de comunicación depende de si interesa conservar cada muestra, conocer el valor más reciente o avisar de un evento.
+
+### Temario y acceso directo
+
+| N.º | Tema | Contenidos principales |
+|:---:|---|---|
+| 01 | [Colas y estructura de los mensajes](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/01-Colas-y-Mensajes.md) | Copia de datos, capacidad y operaciones FIFO. |
+| 02 | [Productor y consumidor](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/02-Productor-y-Consumidor.md) | Envío de muestras, espera de datos y control de errores. |
+| 03 | [Capacidad de la cola y sobrecarga](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/03-Capacidad-y-Sobrecarga.md) | Acumulación de mensajes, pérdidas y último valor. |
+| 04 | [Semáforos e interrupciones](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/04-Semaforos-e-Interrupciones.md) | Eventos binarios, conteo y procesamiento diferido. |
+| 05 | [Mutex e inversión de prioridad](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/05-Mutex-e-Inversion-de-Prioridad.md) | Propiedad de recursos, herencia y prevención de bloqueos. |
+| 06 | [Integración de un monitor de temperatura](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/06-Integracion-del-Monitor.md) | LM35, control con histéresis, colas y LCD por I2C. |
+
+[Índice de la Semana 11](Semana-11-Comunicacion-y-Sincronizacion-en-FreeRTOS/README.md)
 
 ---
 
